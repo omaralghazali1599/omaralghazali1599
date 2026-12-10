@@ -1,16 +1,13 @@
-## Hi there 👋
+# Omar Alghazali — QA Engineer (Berlin)
 
-<!--
-**omaralghazali1599/omaralghazali1599** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+4+ years in manual, automated, API, performance and AI-assisted testing.
+M.Sc. Software Engineering — thesis (95%) on LLM-based test case generation.
 
-Here are some ideas to get you started:
+**Automation:** Playwright (TS) · Selenium (Java) · Cypress · REST Assured · Postman
+**Performance:** JMeter · k6 · Locust
+**AI in testing:** Claude Code · Playwright MCP · DeepEval · RAGAS · LangSmith
+**CI & tools:** GitHub Actions · Git · Jira
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📌 Start here: [Enterprise QA Pipeline](https://github.com/omaralghazali1599/Enterprise-QA-Pipeline) · [Game Backend Load Tests](https://github.com/omaralghazali1599/game-load-tests) · [Automation Exercise Suite](https://github.com/omaralghazali1599/automation-exercise-playwright)
+
+📫 [LinkedIn](https://www.linkedin.com/in/omar-alghazali-355688249/) · omaralghazali1599@gmail.com
